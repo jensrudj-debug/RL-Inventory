@@ -1,0 +1,5 @@
+,cost_per_day,fill_rate,stockout_rate,turnover,waste_units,avg_return
+Reorder-point rule,46.31,0.814,0.258,208.749,190.635,-62.405
+Forecast + safety stock,44.642,0.778,0.33,278.522,96.013,-63.686
+PPO,39.051,0.875,0.204,192.308,169.689,-54.309
+DQN,41.636,0.851,0.216,179.743,169.212,-57.594
